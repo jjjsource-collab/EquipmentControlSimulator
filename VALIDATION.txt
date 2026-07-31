@@ -1,0 +1,9 @@
+Created for Visual Studio 2022 / .NET 8 WPF.
+
+Static validation performed in the generation environment:
+- Solution/project structure created
+- XML/XAML files parsed as well-formed XML
+- Package versions pinned
+- ZIP integrity checked
+
+A full WPF build requires Windows, Visual Studio 2022, the .NET desktop workload, and NuGet package restore.
